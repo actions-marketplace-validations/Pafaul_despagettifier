@@ -1,0 +1,30 @@
+# Build output (see Makefile)
+/bin/
+
+# Binaries and test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace (local)
+go.work
+go.work.sum
+
+# Vendored deps (uncomment if you never commit vendor/)
+# /vendor/
+
+# Coverage
+*.coverprofile
+coverage.out
+coverage.html
+
+# OS / editor noise
+.DS_Store
+*~
+
+# JetBrains IDEs
+.idea/

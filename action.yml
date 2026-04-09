@@ -1,0 +1,20 @@
+name: Despagettifier
+description: Analyze cyclomatic-style complexity for Go, JavaScript, and Rust sources
+branding:
+  icon: activity
+  color: gray-dark
+
+inputs:
+  paths:
+    description: >-
+      Space- or newline-separated file paths or glob patterns. Uses filepath.Glob per argument;
+      recursive ** is not expanded inside the tool—expand in your shell or list paths explicitly.
+    required: true
+  sort:
+    description: "Sort mode before printing: complexity, line, name, or empty for default order."
+    required: false
+    default: ""
+
+runs:
+  using: docker
+  image: Dockerfile
